@@ -1,0 +1,6 @@
+# .claudeignore
+.env
+.env.local
+.env.*.local
+*.pem
+secrets/
